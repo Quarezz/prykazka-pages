@@ -243,6 +243,13 @@ a:hover{text-decoration-thickness:2px}
  section:has(details[open]) img{width:min(30vw,16svh)}
  body{line-height:1.4}
 }
+#second .qr summary{margin:4px auto 0;padding:6px 0;min-height:44px;background:none;border:0;font-size:.9rem;font-weight:500;text-wrap:balance}
+.qr summary::before{content:"";width:.5em;height:.5em;flex:none;margin:0 .75em;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(-45deg)}
+.qr[open] summary::before{transform:rotate(45deg)}
+#second .qr img{display:block;width:180px;max-width:100%;height:auto;margin:6px auto 0;border-radius:0;box-shadow:none;background:white}
+@media(min-width:701px){
+ #second:has(details[open]){align-items:start}
+}
 </style>
 </head>
 <body>
@@ -278,6 +285,10 @@ a:hover{text-decoration-thickness:2px}
 <p>Розминку завершено! Для повного матчу потрібен застосунок Folklore на iPhone. У ньому 46 безкоштовних карток для <span style="white-space:nowrap">2–6 команд</span>.</p>
 <p>Виберіть «Грати в компанії», назвіть команди й виберіть час на відповідь.</p>
 <a href="https://apps.apple.com/app/apple-store/id6761902704?pt=119127207&amp;ct=folkloreUAParty01&amp;mt=8" rel="noreferrer">Folklore в App Store</a>
+<details class="qr">
+<summary>Показати QR-код для іншого iPhone</summary>
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQMAAAAHA5RxAAAABlBMVEUAAAD///+l2Z/dAAAAAnRSTlP//8i138cAAAAJcEhZcwAACxIAAAsSAdLdfvwAAAF9SURBVFiF7ZdBksMwCAT5Af//JT9gp8GK11s5zuYUlR3brVRNEDByot+P+PJP8YjIrqzOrMx9dHJ9ZpRQRXMZ4uSxSNqhZx7tXIKi3OW/cJ2sXP3VtXAdxKWZiOrHejo4if41HvXg4IwakFXxrGcHR4zItGAsm269nGQoJYWsxPmilSsZMTWlW3KjWSvPLa7WtE6VcLSX09KaVHwjWsc3XJxMSPRqCzzKymOTTeuB4s6Lh+OnOF9scHnqysVpiPELzInYTrwmTs1OdKgrwGozH+PglqTrEl4+FaW20/wYX1916+J40kQ2koia+fHX3KU7fe3isYaa60+kpq18soHhkaBtESvPLdRCPLCmsy+Y+A4oTRcvXRdf10Mdeteti1NTtcJ5wnLy8e2ordveHnTyXbXRzPW+tPJ5UWE7WOfYwjXyee8a56seiz2+7eIxWkQ4sy9dI+e1Jbbv6t4vfJy/G+Ow/II0c45CEOsYF7Fy8h7Xvr8xpZW/HV/+Gf4DNwFB09omyYkAAAAASUVORK5CYII=" alt="QR-код Folklore в App Store">
+</details>
 </details>
 </div>
 </section>
