@@ -219,10 +219,18 @@ header{padding:20px 0;border-bottom:1px solid var(--rule)}
 svg{width:1.1em;color:var(--red)}
 article{display:grid;grid-template-columns:100%;justify-content:space-between;align-content:center;position:relative;min-height:clamp(440px,46vw,600px);padding:36px 40% 36px 0}
 h1{font-size:clamp(min(2.2rem,7.7vw),5.25vw,4.3rem);line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
-img{position:absolute;right:3%;top:50%;transform:translateY(-50%) rotate(3deg);height:auto;max-width:35%;width:min(26vw,340px);object-fit:contain;border-radius:5%;box-shadow:0 16px 36px #4f23083d,0 0 0 1px #43200947}
+article>img{position:absolute;right:3%;top:50%;transform:translateY(-50%) rotate(3deg);height:auto;max-width:35%;width:min(26vw,340px);object-fit:contain;border-radius:5%;box-shadow:0 16px 36px #4f23083d,0 0 0 1px #43200947}
 p{margin:0}
 article p{margin:22px 0 28px;max-width:28em;font-size:1.18rem}
 .actions{gap:12px}
+.download{display:contents}
+figure{display:none}
+@media(min-width:68em){
+ .download{display:flex;align-items:center;gap:3rem}
+ .actions{display:grid}
+ figure{display:block;margin:0;text-align:center;font-size:.9rem}
+ figure img{display:block;margin:0 auto 6px;background:white;border-radius:8px}
+}
 a{color:var(--red);min-height:48px;text-underline-offset:4px}
 .actions a{justify-content:center;padding:12px 20px;text-decoration:none;border:1px solid;border-radius:14px}
 .actions a:first-child{background:var(--red);color:white;border-color:var(--red)}
@@ -238,7 +246,7 @@ footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:0 2rem;width:1
  .brand{font-size:min(1.4rem,11vw)}
  article{display:flex;flex-direction:column;align-items:center;text-align:center;padding:18px 0 28px}
  h1{font-size:clamp(min(1.85rem,12.8vw),8vw,2.65rem);max-width:14em}
- img{position:static;transform:rotate(3deg);height:auto;width:min(46vw,27svh,232px);max-width:80%;margin:20px 0}
+ article>img{position:static;transform:rotate(3deg);height:auto;width:min(46vw,27svh,232px);max-width:80%;margin:20px 0}
  article p{font-size:1rem;margin:0 0 16px;max-width:22em}
  .actions{width:min(100%,22rem);gap:10px}
  .actions a{width:100%;padding:10px}
@@ -246,7 +254,7 @@ footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:0 2rem;width:1
 }
 @media(max-height:650px) and (max-width:740px){
  article{padding-block:12px 18px}
- img{margin:13px 0;width:min(42vw,23svh)}
+ article>img{margin:13px 0;width:min(42vw,23svh)}
  article p{margin-bottom:10px;line-height:1.4}
 }
 </style>
@@ -263,9 +271,15 @@ footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:0 2rem;width:1
 <h1>Вгадай українську приказку за малюнком</h1>
 <img src="./market.webp" width="410" height="619" alt="На ярмарку покупець простягає монети. Зі згортка в руках продавця визирають вушка й вуса.">
 <p>Що визирає з клунка? Роздивись малюнок і згадай вислів.</p>
+<div class="download">
 <div class="actions">
 <a href="./try/#home" rel="noreferrer">Спробувати три загадки онлайн</a>
 <a href="https://apps.apple.com/app/apple-store/id6761902704?pt=119127207&amp;ct=folkloreUAHome01&amp;mt=8" rel="noreferrer">Завантажити в App Store</a>
+</div>
+<figure>
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQMAAAAHA5RxAAAABlBMVEUAAAD///+l2Z/dAAAAAnRSTlP//8i138cAAAAJcEhZcwAACxIAAAsSAdLdfvwAAAF9SURBVFiF7ZdBksMwCAT5Af//JT9gp8GK11s5zuYUlR3brVRNEDByot+P+PJP8YjIrqzOrMx9dHJ9ZpRQRXMZ4uSxSNqhZx7tXIKi3OW/cJ2sXP3VtXAdxKWZiOrHejo4if41HvXg4IwakFXxrGcHR4zItGAsm269nGQoJYWsxPmilSsZMTWlW3KjWSvPLa7WtE6VcLSX09KaVHwjWsc3XJxMSPRqCzzKymOTTeuB4s6Lh+OnOF9scHnqysVpiPELzInYTrwmTs1OdKgrwGozH+PglqTrEl4+FaW20/wYX1916+J40kQ2koia+fHX3KU7fe3isYaa60+kpq18soHhkaBtESvPLdRCPLCmsy+Y+A4oTRcvXRdf10Mdeteti1NTtcJ5wnLy8e2ordveHnTyXbXRzPW+tPJ5UWE7WOfYwjXyee8a56seiz2+7eIxWkQ4sy9dI+e1Jbbv6t4vfJy/G+Ow/II0c45CEOsYF7Fy8h7Xvr8xpZW/HV/+Gf4DNwFB09omyYkAAAAASUVORK5CYII=" alt="QR-код Folklore в App Store">
+<figcaption>Наведи камеру iPhone на код</figcaption>
+</figure>
 </div>
 </article>
 <section aria-label="Folklore на iPhone">
@@ -275,6 +289,7 @@ footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:0 2rem;width:1
 </section>
 <a href="./frazeolohizmy-pro-nis/">Три фразеологізми зі словом «ніс»</a>
 <a href="./zlydni/">Хто такі Злидні в «Лісовій пісні»?</a>
+<a href="./robyty-z-mukhy-slona/">Хто перебільшує в історії про концерт?</a>
 </main>
 <footer><a href="./support.html">Підтримка</a><a href="./privacy.html">Політика конфіденційності</a>
 <nav aria-label="Folklore у соцмережах">
