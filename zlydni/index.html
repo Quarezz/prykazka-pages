@@ -212,9 +212,11 @@ section{grid-row:2;grid-column:2}
 p{margin:1em 0}
 h2{color:#982f1d;font-size:1.48rem;text-wrap:balance}
 aside{align-self:start;border-top:1px solid #cfb896;padding-top:18px}
-aside p{margin:0 0 12px}
+aside p{width:100%;margin:0 0 4px}
 .play{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 24px;background:#982f1d;color:white;text-decoration:none;border-radius:14px}
 .play:hover{background:#762313}
+aside{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.store{display:flex;align-items:center;min-height:44px;scroll-margin:8px}
 @media(max-width:760px){
  body{font-size:1rem;max-width:32rem}
  header{justify-content:center;padding:10px 0}
@@ -222,11 +224,14 @@ aside p{margin:0 0 12px}
  article{display:flex;flex-direction:column;padding:14px 0 28px}
  h1{font-size:clamp(1.55rem,7.3vw,2.2rem);align-self:center;text-align:center;max-width:15em}
  video{width:min(83vw,31.5svh,100%);margin:16px 0}
- aside{text-align:center;width:100%;padding:0 0 20px;border:0;border-bottom:1px solid #cfb896}
+ aside{display:block;text-align:center;width:100%;padding:0 0 20px;border:0;border-bottom:1px solid #cfb896}
  aside p{max-width:20em;margin:0 auto 10px;line-height:1.35;text-wrap:balance}
  .play{width:min(100%,20rem)}
+ .store{width:fit-content;margin:8px auto 0}
 }
 @media(max-width:760px) and (max-height:680px){
+ .store{margin-top:4px}
+ .store:focus-visible,.play:focus-visible{outline-offset:1px}
  header{padding:6px 0}
  article{padding-top:9px}
  video{width:min(80vw,30svh);margin:10px 0}
@@ -262,6 +267,7 @@ aside p{margin:0 0 12px}
 <aside>
 <p>Упізнали вислів про кота? З цієї загадки починається демо.</p>
 <a class="play" href="../try/#zlydni" rel="noreferrer">Перевірити свою відповідь</a>
+<a class="store" href="https://apps.apple.com/app/apple-store/id6761902704?pt=119127207&amp;ct=folkloreUAZlydni01&amp;mt=8" rel="noreferrer">Folklore в App Store</a>
 </aside>
 <section aria-label="Переказ і значення вислову">
 <p>Злидні — це голодні духи, що уособлюють бідність. Вони вже сидять під порогом Лукашевої хати й чекають, поки хтось відчинить двері.</p>
